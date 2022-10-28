@@ -2,7 +2,7 @@
 ***
 [Dr. Serdar Arslan](https://github.com/serdarslan/)
 
-### GROUP MEMBERS
+### TEAM MEMBERS
 ***
 [Bahu Tongal](https://github.com/bahutongal) 201811058
 
