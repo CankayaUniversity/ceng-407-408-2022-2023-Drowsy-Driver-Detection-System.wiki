@@ -66,7 +66,7 @@ Task ConNN," in IEEE Access, vol. 8, pp. 12491-12498, 2020](https://ieeexplore.i
 
 ***
 
-#  [If you like our study you can download our paper via click this.Thanks:blush:](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Drowsy-Driver-Detection-System/files/9992468/A.Review.of.the.Computer.Engineering.Literature.Relating.to.Drowsy.Driver.Detection.System.pdf)
+#  [If you like our study you can download our paper via click this.Thanks!:blush:](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Drowsy-Driver-Detection-System/files/9992468/A.Review.of.the.Computer.Engineering.Literature.Relating.to.Drowsy.Driver.Detection.System.pdf)
 
 
 
