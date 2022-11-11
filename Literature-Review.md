@@ -64,7 +64,7 @@ Task ConNN," in IEEE Access, vol. 8, pp. 12491-12498, 2020](https://ieeexplore.i
 * [[17]	Ibe, T., Fujiwara, K., Hiraoka, T., Abe, E., & Yamakawa, T. (2020). Development of Game- Like System Using Active Behavior Input for Wakefulness-Keeping Support in Driving. IEEE Transactions on Intelligent Vehicles, 6(2), 323-332.](https://ieeexplore.ieee.org/abstract/document/6779459/?casa_token=pIWppxOPPEoAAAAA:YEEmag-uKcuq8AXYiV8EuJLEQKYKcgLeLAb9viXSY0lCiirFgzMIwFJKQwsDDJ5N8MZMFFsYIw)
 * [[18]	Coetzer, R. C., & Hancke, G. P. (2011, June). Eye detection for a real-time vehicle driver fatigue monitoring system. In 2011 IEEE Intelligent Vehicles Symposium (IV) (pp. 66-71). IEEE.](https://ieeexplore.ieee.org/abstract/document/5940406/?casa_token=o4pJ6Rk7YXAAAAAA:9dwp7M7Jjgf9znpcplnePEDSUFX5t8B17IhrKEWqx95zGYyi1sqAhY-AelV0jDr4Nm3_ynSDvg)
 
-* ## If you like our study you can read our paper via click this.Thanks :blush:!
+* ## If you like our study you can read our paper via click this.Thanks :blush:
 
 
 
