@@ -33,7 +33,7 @@ Driver   Drowsiness Detection [9] | 83% | CNN
 Eye   Detection for a Real-time [18] | - | ANN–SVM–AdaB
 Driver   Safety Detection [3] | 99% | FD–NN–TL-VGG
 Drowsiness   Detection Techniques [4] | - | VSM–HMM–SVM
-     Figure-1 Algorithms are used in articles
+> Figure-1 Algorithms are used in articles
 
 
 Some problems may occur during the implementation phase of this project. We need to anticipate them. Some of the problems that may occur in the project are: 
@@ -56,7 +56,7 @@ Automatic   Driver Detection [13] | Their   own datasets
 Driven   Facial Emotion Recognition [7] | FER-2013   and CK+
 Driver   Drowsiness Detection [5] | NTHU
 Driver   Safety Detection [3] | Mixture   dataset of ZJU
-     Figure-2 Dataset is used in articles
+> Figure-2 Dataset is used in articles
 
 
 ## Top papers
