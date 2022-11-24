@@ -23,6 +23,19 @@ Using machine learning/deep learning algorithms, there are numerous studies on d
 
 We are considering using computer vision algorithms used for face recognition. In addition, using artificial neural networks (CNN), we will ensure that the project includes deep learning algorithms and learn the status of the driver from the data itself. We will check the accuracy of this learning with different metrics and try to maximize it. In addition, we will make it permanent through an android or web application by using the models derived because of this. Thus, the system will become usable for a long time. Although I said only CNN above, different methods are used in different articles that we will see in the future. To give a short example of these, RNN and RF algorithms are used in the article [11]. The articles in [9] and [10] used CNN, the method we are talking. In the article in [13], unlike the others, ANN combined with DFT was used. The articles in [18] used artificial neural networks (ANN), support vector machines (SVM), and adaptive boosting to improve accuracy of model. As a final example, the article in [7] can be given. QDNN (Quantum Dot Neural Network) algorithm was used to achieve the desired results. In short, different algorithms can be used according to the purpose of the article.
 
+Article | Accuracy | Algorithms
+-- | -- | --
+Real-time Driver Detection [1] | 98.81% | M-ConNN
+Automatic   Driver Detection [13] | 72.25% | ANN–EAR–MAR
+Driven   Facial Emotion Recognition [7] | 99.31% | QDNN
+Real-time   Driver Drowsiness [2] | 95.2%   - 93.5% | CNN-   MTCNN
+Driver   Drowsiness Detection [9] | 83% | CNN
+Eye   Detection for a Real-time [18] | - | ANN–SVM–AdaB
+Driver   Safety Detection [3] | 99% | FD–NN–TL-VGG
+Drowsiness   Detection Techniques [4] | - | VSM–HMM–SVM
+
+
+
 Some problems may occur during the implementation phase of this project. We need to anticipate them. Some of the problems that may occur in the project are: 
 * Errors that may occur when using the pre-defined dataset,
 * Difficulty finding training data,
