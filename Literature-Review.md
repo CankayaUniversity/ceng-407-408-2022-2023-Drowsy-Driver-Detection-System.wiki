@@ -42,8 +42,32 @@ Some problems may occur during the implementation phase of this project. We need
 * Errors that may occur while performing Face Recognition
 
 If these problems occur, they will be tried to be overcome with different engineering methods and the project will be successful.
+
+### Finding Appropriate Dataset and Pre-defined Dataset Problems
+This problem has been mentioned in most articles used in the literature. Every dataset published so far has issues or deficiencies, albeit different from each other. For instance, no videos were taken in the dark in one, or a data set was not created for individuals using glasses in the other. Due to these problems, when the system encounters such data, the accuracy value will decrease, and its reliability will decrease. To avoid such issues, both the datasets in the literature are used, and a dataset created by us is intended to be used in our project. Thus, we will bring a new dataset to the literature and try to increase the evaluation values of the project.
+
+### Face Recognition Problem
+While using the obtained datasets, the videos will be framed by different libraries used for computer vision such as OpenCV. It is aimed to make face detection on the obtained frames. However, the fact that the person in the photo has glasses or the photos are taken in dark environments can easily prevent detection. To prevent these, different algorithms or different formulas that can be found in the literature that can detect eye and mouth deficits can be used. These formulas will be applied to the system by using the facial landmarks to be obtained and calculations will be made.
+
+
 ## Computer Science Topic Fields and Subfields
 The fields of this project are mainly Software and its engineering and Artificial Intelligence. According to the methods to be used in its content, computer vision, Deep Neural Networks (CNN, LSTM, etc.) can be added. This list of fields can be further developed with different algorithms to be added or added. In addition, this project will be developed in python language and basic python libraries such as Scikit-learn, Keras, Tensorflow, PyTorch, and YOLO will be used. In another part, we will examine different articles.
+
+### CNN
+For picture identification, CNN, or the Convolutional Neural Network object detection technique, is utilized. In this approach, we choose distinct areas from various portions of a picture and attempt to categorize the presence of an item in that region. The CNN algorithm, on the other hand, can only select a restricted number of areas.
+
+### YOLO
+The YOLO (You Only Look Once) algorithm is quite different from prior approaches. It has been taught to do bounding box prediction and classification simultaneously. As a result, the YOLO algorithm is quicker than the CNN method. However, YOLO has similarities with earlier algorithms. It also has certain disadvantages. Because each grid may only have two bounding boxes, YOLO may fail if items are too close together. Furthermore, because of spatial constraints, it has difficulty identifying tiny objects.
+
+### Scikit-learn, Keras and Tensorflow
+Scikit-learn is a popular Python tool for data research and machine learning. It supports a wide range of operations and offers a variety of algorithms. Scikit-learn also includes documentation for its classes, methods, and functions, as well as the algorithms that are employed.
+TensorFlow is a deep learning math library that is open source. TensorFlow, which is part of the machine learning cluster, also supports classical machine learning methods and was created largely for internal Google usage by the Google Brain team. TensorFlow is defined as a deep learning (Deep learning) library with open-source code. With a single API (Application Programming Interface), TensorFlow's flexible structure allows calculations on all systems.
+Keras is a deep learning package that works atop the previously stated TensorFlow. It is a Python package that does not define nearly any deep learning model. It is a high-level neural network API that can be used with not just TensorFlow but also Theano and CNTK.
+
+### RNN - LSTM
+The results of people's experiences and activities provide some opportunities for learning. To move on, these inferences are stored in memory and reused as necessary. In neural networks, fresh outputs are produced and stored in memory while some inputs are used repeatedly as needed. Traditional neural networks lack a system for remembering previously learned information. Recurrent neural networks (RNNs) are intended to analyze input in time and in sequence and to transfer information in various steps. A neural network can analyze data that is presented as a time series and has a relationship between the individual time steps.
+A typical step inside the RNN is differentiated by the LSTM. This difference is that new parameters are created and stored via a variety of mathematical processes, as opposed to a conventional basic neural network construction. So, when necessary, it is possible to obtain the input or output data from the preceding steps. By transmitting the data from the previous layer to the necessary ports and performing mathematical operations, it simultaneously stores an output value and delivers it as an input to the next layer.
+
 
 ## Main findings
 While scanning articles, most of the articles prepared on the drowsy driver detection system focused on 2 basic features. The first is psychological scales that can be obtained by methods such as EEG, and the other is physical scales that focus on facial, mouth, and body movements. Some models give very good results in both. These have been achieved with different algorithms and methods. The method we will use in our project is the algorithms that will enable the processing of facial expressions. It will focus on this, and the project will be developed on it. If the results of our study on physical scales are good, psychological scales can be included in the project by using different methods in the articles we will talk about.
