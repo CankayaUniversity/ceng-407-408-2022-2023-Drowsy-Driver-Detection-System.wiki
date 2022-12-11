@@ -23,7 +23,7 @@ panicking the driver. While doing the project, we design to provide diverse soft
 as Artificial Intelligence, Deep Learning, Machine Learning. This SRS documents contains the project
 requirements, and Software Requirements Specification for drowsiness detection.
 
-# 1.2. Scope
+##  1.2. Scope
 Our project is aimed to make an application that will determine the state of sleep by examining the
 state and movement of the user. This determination will not be based solely on the application of computer
 vision. Of course, there will be instant eye, mouth, and face detection, but it is aimed to use machine
@@ -72,3 +72,65 @@ appearance.
 | Object Detection|The detection of objects is a computer science technology. The computer decides and recognizes what thething is using visual methods.|
 | Convolutional Neural Network (CNN)|It's a feed-forward artificial neural network with a high level of complexity.|
 |Artificial Neural Network (ANN)|Computer model that processing components that inputs and output results based on predetermined activation functions.|
+
+
+### 1.3.3 User Characteristics
+### 1.3.3.3. Driver
+ The driver is the person responsible for driving the car. The image will be taken by the camera
+system. The driver is the person whose image will be processed by the other system and drowsiness
+detection will be made. Tasks of driver are given below:
+• Driving a car
+• Starting the application
+
+### 1.3.3.4. System
+It is the characteristic system that will do the main operations of the application. All face detection
+operations, warning operations, making the camera shoot video are the part of the trained model. It
+constitutes the main and very important part of the project. Tasks of system are given below:
+• Face recognition system
+• Implementation of the trained model
+• Making Classification (Drowsiness detection)
+• Taking video of the driver
+• Obtaining frames from video
+• Detection of the mouth and eye areas
+• Activation of the warning system in case of detected drowsiness
+• Ensuring system recovery in any system error
+
+## 1.3.4. Overview of Functional Requirements
+| Use Case Title| Description|
+| --------------------------------------------------| -------------------------------------------------------------------------------|
+|Capture Frame|Obtains the pictures from momentarily videos.|
+|Capture Real Time Video|Record the real time video of driver.|
+|Detect Mouth |Determines the position of mouth and detect yawning|
+|Detect Eyes|Detects the eyes of driver and calculate aperture size|
+|Detect Face |Detect the facial expression of driver|
+|Detect Status of Head|Detect the position of the head of driver|
+|Performs Alerts|Give a alarm when detect drowsiness|
+|Detect Drowsiness|Calculate the data with given algorithms and detect drowsiness|
+
+## 1.3.5. Limitations
+This system starts to take a video of the driver after startup. The frames obtained from this video; it
+tries to predict the driver's condition with the help of pre-trained models. According to this prediction
+result, the system may give an alert. That is, the system decides for itself whether there is a suspicious
+situation or not. In addition, thanks to the mouth opening obtained while performing face detection, it can
+reach the yawning number and give a warning after a certain number. Therefore, it must always work
+correctly. There are some cases where this system requires limitations.
+• An attempt has been made to find a solution to the drowsiness problem. However, it is difficult to
+find a solution for each different situation. Likely, the project will not work well in certain
+environmental conditions.
+• In the eye recognition process, which plays an important role in the perception of the drowsiness
+state, it becomes difficult for the system to function properly when different eye positions occur.
+For this, mouth detection is also used, but the same problem applies here.
+• Keeping the user's head down causes the system to misunderstand the status of the drowsiness.
+• There is no dual-user availability.
+• If the system cannot identify the status of drowsiness in seconds, the system should give an alert
+about the identification.
+
+# 2. Reference
+● IEEE Computer Society. (2009). IEEE Standard for Information Technology—Systems Design—
+Software Design Descriptions. IEEE. New York: IEEE. IEEE Std 1016
+● Sommerville, I. (2016). Software engineering. Boston: Pearson Education Limited
+
+# 3. Specific Requirements
+## 3.1. External Interfaces
+## 3.2. Detailed Description of Functional Requirements
+### 3.2.1. Use Case Diagram
