@@ -63,3 +63,12 @@ appearance.
 
 ###  1.3.2. Glossary
 
+| Term   | Definition |
+| --------------------------------------------------| -------------------------------------------------------------------------------|
+| Actor | An actor can be a user like driver. It can be also another software system that interacts with the system|
+| Python  | Python is high-level programming language, which is preferable when Machine Learning, Deep Learning algorithms are used.|
+| Software Requirement Specification (SRS)| A document that contains a detailed explanation of the system's operations, needs, restrictions, and operatingconditions. The following document is an SRS document.|
+| User  | Users can be drivers who will drive and provide us with the dataset taken from their videos and make our application good.|
+| Object Detection|The detection of objects is a computer science technology. The computer decides and recognizes what thething is using visual methods.|
+| Convolutional Neural Network (CNN)|It's a feed-forward artificial neural network with a high level of complexity.|
+|Artificial Neural Network (ANN)|Computer model that processing components that inputs and output results based on predetermined activation functions.|
