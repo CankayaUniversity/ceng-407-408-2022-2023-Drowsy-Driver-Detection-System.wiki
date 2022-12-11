@@ -181,3 +181,8 @@ Software Design Descriptions. IEEE. New York: IEEE. IEEE Std 1016
 ### 3.4.1 DFD Diagrams 
 In this section, data flow diagram is stated.
 
+![Ekran Görüntüsü (360)](https://user-images.githubusercontent.com/64971014/206916531-23e25953-a467-4305-8b58-24116a4a0d8d.png)
+![Ekran Görüntüsü (361)](https://user-images.githubusercontent.com/64971014/206916533-077315fb-30fa-487b-add1-63d06657c3c6.png)
+![Ekran Görüntüsü (362)](https://user-images.githubusercontent.com/64971014/206916535-18dc3796-9106-4ab3-be9f-457e2301d4b2.png)
+![Ekran Görüntüsü (363)](https://user-images.githubusercontent.com/64971014/206916536-11d493a8-3509-40cf-834d-4d01d3eee58e.png)
+![Ekran Görüntüsü (364)](https://user-images.githubusercontent.com/64971014/206916537-7b6d4471-eeb0-4b7d-bc6e-b526d70ff310.png)
