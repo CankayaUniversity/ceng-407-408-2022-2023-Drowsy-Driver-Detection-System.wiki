@@ -6,8 +6,6 @@
 ***
 [Bahu Tongal](https://github.com/bahutongal) 201811058
 
-[Büşra Sümeyye Tatlı](https://github.com/busrasumeyye) 201811056
-
 [Mert Alp Kuvandık](https://github.com/mertalpkuvandik) 201911038
 
 [Volkan Mazlum](https://github.com/VolkanMazlum) 201811045
