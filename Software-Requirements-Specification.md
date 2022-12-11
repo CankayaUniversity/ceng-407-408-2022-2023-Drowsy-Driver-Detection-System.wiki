@@ -134,3 +134,50 @@ Software Design Descriptions. IEEE. New York: IEEE. IEEE Std 1016
 ## 3.1. External Interfaces
 ## 3.2. Detailed Description of Functional Requirements
 ### 3.2.1. Use Case Diagram
+![Ekran Görüntüsü (334)](https://user-images.githubusercontent.com/64971014/206914699-f207a133-e0ae-4ab8-ac30-e59e00c0bcdc.png)
+### 3.2.2. Driver Use Cases
+![Ekran Görüntüsü (336)](https://user-images.githubusercontent.com/64971014/206914620-ebc50520-664e-4274-92c1-fe77ef6df53b.png)
+![Ekran Görüntüsü (338)](https://user-images.githubusercontent.com/64971014/206914655-b04675b4-3fbe-4a15-96d9-ec9e8458b121.png)
+### 3.2.3. System Use Cases
+![Ekran Görüntüsü (340)](https://user-images.githubusercontent.com/64971014/206914896-e4b4de80-1d6e-4a60-b887-83f5e37aebe2.png)
+![Ekran Görüntüsü (348)](https://user-images.githubusercontent.com/64971014/206915120-9f2f9136-abef-49c8-9792-74f12de98860.png)
+![Ekran Görüntüsü (349)](https://user-images.githubusercontent.com/64971014/206915121-289730e8-842e-4577-ad78-371db92be054.png)
+![Ekran Görüntüsü (350)](https://user-images.githubusercontent.com/64971014/206915130-904871a2-7cef-42f2-89f7-fe4e95c85018.png)
+![Ekran Görüntüsü (351)](https://user-images.githubusercontent.com/64971014/206915132-6d1e81b6-8531-4825-a119-60153a605d06.png)
+![Ekran Görüntüsü (352)](https://user-images.githubusercontent.com/64971014/206915134-8e3c3153-b079-4d3b-af17-1a6295d4ec72.png)
+![Ekran Görüntüsü (353)](https://user-images.githubusercontent.com/64971014/206915139-91ec668d-fc6e-4a02-9a93-3beaf2ac358f.png)
+![Ekran Görüntüsü (354)](https://user-images.githubusercontent.com/64971014/206915142-17753a11-ab33-4d51-8960-da92ededa7d3.png)
+### 3.3.2. Safety Requirements
+| Safety Requirements| Description|
+| --------------------------------------------------| -------------------------------------------------------------------------------|
+|Safe Controlling |When the system becomes unusable, the driver must be informed, and the system must be restarted.|
+|Accurately and Safely Alerting|The system must report system faults by alerts accurately and safely. |
+|Detection |The system needs to detect face, mouth, and eyes from frames of video and clarify the state of the driver if it detects drowsiness.|
+
+
+###3.3.3. Security Requirements
+| Security Requirements| Description|
+| --------------------------------------------------| -------------------------------------------------------------------------------|
+|Wi-fi Connection|The system should send video continuously via Wi-Fi if we use a web application. This connection should be proper|
+|Application Access|A system will be developed in which the videos will be automatically transferred to the system. These images must be transferred in a protected manner to apply the algorithm and clarify the state of the driver.|
+
+
+### 3.3.4. Software Quality Attributes
+
+| Software Quality Attributes| Definition|
+| --------------------------------------------------| -------------------------------------------------------------------------------|
+|Reliability|Every functionality of the code that we created should be able to work without error in any typical scenario|
+|Robustness|The system will work properly in different environmental conditions and in different views.|
+|Portability |The system should work on Windows. |
+|Correctness|System must predict state of driver by drowsiness with high accuracy. |
+|Learnability |System will be easy to understand and simple.|
+|Maintainability|When a failure happens, the system must recover it without causing fatal changes to the code structure and it should be restarted to work properly.|
+|Extensibility|System can be improved with additional features in terms of different algorithms. Therefore, new system is extendable. |
+|Testability|The system must function without mistakes and be tested with various situations.|
+|Efficiency|The system should work with maximum performance.|
+|Usability|By using our system which is easy to use, our system can be operated. |
+## 3.4. Functional Modeling (DFD)
+
+### 3.4.1 DFD Diagrams 
+In this section, data flow diagram is stated.
+
