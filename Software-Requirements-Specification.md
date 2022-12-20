@@ -75,14 +75,14 @@ appearance.
 
 
 ### 1.3.3 User Characteristics
-### 1.3.3.3. Driver
+#### 1.3.3.1. Driver
  The driver is the person responsible for driving the car. The image will be taken by the camera
 system. The driver is the person whose image will be processed by the other system and drowsiness
 detection will be made. The tasks of the driver are given below:
 * Driving a car
 * Starting the application
 
-### 1.3.3.4. System
+#### 1.3.3.2. System
 It is the characteristic system that will do the main operations of the application. All face detection
 operations, warning operations, and making the camera shoot video are part of the trained model. It
 constitutes the main and very important part of the project. Tasks of the system are given below:
@@ -95,7 +95,7 @@ constitutes the main and very important part of the project. Tasks of the system
 * Activation of the warning system in case of detected drowsiness
 * Ensuring system recovery in any system error
 
-## 1.3.4. Overview of Functional Requirements
+### 1.3.4. Overview of Functional Requirements
 | Use Case Title| Description|
 | --------------------------------------------------| -------------------------------------------------------------------------------|
 |Capture Frame|Obtains pictures from momentary videos.|
@@ -107,7 +107,7 @@ constitutes the main and very important part of the project. Tasks of the system
 |Performs Alerts|Give an alarm when detecting drowsiness|
 |Detect Drowsiness|Calculate the data with given algorithms and detect drowsiness|
 
-## 1.3.5. Limitations
+### 1.3.5. Limitations
 This system starts to take a video of the driver after startup. The frames obtained from this video; it
 tries to predict the driver's condition with the help of pre-trained models. According to this prediction
 result, the system may give an alert. That is, the system decides for itself whether there is a suspicious
