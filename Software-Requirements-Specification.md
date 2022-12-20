@@ -145,7 +145,7 @@ environmental conditions.
 ![Ekran Görüntüsü (353)](https://user-images.githubusercontent.com/64971014/206915139-91ec668d-fc6e-4a02-9a93-3beaf2ac358f.png)
 ![Ekran Görüntüsü (354)](https://user-images.githubusercontent.com/64971014/206915142-17753a11-ab33-4d51-8960-da92ededa7d3.png)
 ## 3.3. Non-Functional Requirements
-### 3.3.2. Safety Requirements
+### 3.3.1. Safety Requirements
 | Safety Requirements| Description|
 | --------------------------------------------------| -------------------------------------------------------------------------------|
 |Safe Controlling |When the system becomes unusable, the driver must be informed, and the system must be restarted.|
@@ -153,14 +153,14 @@ environmental conditions.
 |Detection |The system needs to detect face, mouth, and eyes from frames of video and clarify the state of the driver if it detects drowsiness.|
 
 
-###3.3.3. Security Requirements
+###3.3.2. Security Requirements
 | Security Requirements| Description|
 | --------------------------------------------------| -------------------------------------------------------------------------------|
 |Wi-fi Connection|The system should send video continuously via Wi-Fi if we use a web application. This connection should be proper|
 |Application Access|A system will be developed in which the videos will be automatically transferred to the system. These images must be transferred in a protected manner to apply the algorithm and clarify the state of the driver.|
 
 
-### 3.3.4. Software Quality Attributes
+### 3.3.3. Software Quality Attributes
 
 | Software Quality Attributes| Definition|
 | --------------------------------------------------| -------------------------------------------------------------------------------|
