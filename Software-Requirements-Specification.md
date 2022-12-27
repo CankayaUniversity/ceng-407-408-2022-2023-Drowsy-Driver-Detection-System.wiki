@@ -130,7 +130,7 @@ environmental conditions.
 We will assume that this system is used under the following assumptions and dependencies.
 
 * The device is connected to an integrated camera system in the car.
-* For now, it is assumed that the driver is driving in the dark.
+* For now, it is assumed that the driver is not driving in the dark.
 
 # 2. Reference
 * IEEE Computer Society. (2009). IEEE Standard for Information Technology—Systems Design— Software Design Descriptions. IEEE. New York: IEEE. IEEE Std 1016
