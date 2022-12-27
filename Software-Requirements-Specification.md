@@ -122,6 +122,13 @@ environmental conditions.
 * Keeping the user's head down causes the system to misunderstand the status of the drowsiness.
 * There is no dual-user availability.
 * If the system cannot identify the status of drowsiness in seconds, the system should give an alert about the identification.
+### 1.3.6. Dependency and Assumptions
+
+We will assume that this system is used under the following assumptions and dependencies.
+
+•	The device is connected to an integrated camera system in the car.
+
+•	For now, it is assumed that the driver is driving in the dark.
 
 # 2. Reference
 * IEEE Computer Society. (2009). IEEE Standard for Information Technology—Systems Design— Software Design Descriptions. IEEE. New York: IEEE. IEEE Std 1016
