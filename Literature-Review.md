@@ -50,7 +50,7 @@ This problem has been mentioned in most articles used in the literature. Every d
 While using the obtained datasets, the videos will be framed by different libraries used for computer vision such as OpenCV. It is aimed to make face detection on the obtained frames. However, the fact that the person in the photo has glasses or the photos are taken in dark environments can easily prevent detection. To prevent these, different algorithms or different formulas that can be found in the literature that can detect eye and mouth deficits can be used. These formulas will be applied to the system by using the facial landmarks to be obtained and calculations will be made.
 
 
-## Computer Science Topic Fields and Subfields
+## Field of This Project and Algorithms that are used
 The fields of this project are mainly Software and its engineering and Artificial Intelligence. According to the methods to be used in its content, computer vision, Deep Neural Networks (CNN, LSTM, etc.) can be added. This list of fields can be further developed with different algorithms to be added or added. In addition, this project will be developed in python language and basic python libraries such as Scikit-learn, Keras, Tensorflow, PyTorch, and YOLO will be used. In another part, we will examine different articles.
 
 ### CNN
