@@ -183,18 +183,18 @@ occurs in any input.
 
 This part is the main part of the application. There is a section where the classification and detection
 results are shown, and even the values and warning system according to these results. It is a very
-important interface for the system. It is designed simple so that the user can easily perceive the alert
+important interface for the system. It is designed simply so that the user can easily perceive the alert
 system in any situation.
 ### 4.2.4. Create Account Page
 ![Ekran Alıntısı13](https://user-images.githubusercontent.com/64971014/209986169-2a4964f1-ed87-45f0-97fd-df428b712a71.PNG)
 
 
 In the figure above, there is the create account page of our application. Driver must create an
-account before loginning our app. After this entry, the system will direct user to login page
+account before loginning our app. After this entry, the system will direct the user to the login page
 automatically. It is designed so that the user can use it easily and get used to it immediately. Thanks to
-this design, it is aimed to attract the attention of the user to the system and to increase the efficiency
-### 4.3. Requirements Matrix
-In Figure 14, requirement matrix of our system is stated.
+this design, is aimed to attract the attention of the user to the system and to increase the efficiency
+## 4.3. Requirements Matrix
+In Figure 14, the requirement matrix of our system is stated.
 
 
 ![Ekran Alıntısı14](https://user-images.githubusercontent.com/64971014/209986232-c6062432-613b-4680-918a-5373be1e9341.PNG)
