@@ -105,23 +105,17 @@ ensure the driver's safety.
 ### 4.1.2. Technologies Used
 There are all the software tools we will use in our system below:
 * Python
-We use Python for many operations in our system such as Image Processing, Object Detection
-and Machine Learning.
+> We use Python for many operations in our system such as Image Processing, Object Detection and Machine Learning.
 * Jupyter Notebook
-Jupyter Notebook is an open-source development platform for Python.
+> Jupyter Notebook is an open-source development platform for Python.
 * Image Processing
-In the field of computer engineering, image processing is used for applying computer algorithms to
-perform image processing on images.
+> In the field of computer engineering, image processing is used for applying computer algorithms to perform image processing on images.
 * Object Detection
-In the field of computer vision, object detection is used for applying computer vision algorithms to
-perform detection of an object to an image.
+> In the field of computer vision, object detection is used for applying computer vision algorithms to perform detection of an object to an image.
 * Machine Learning
-We will use Machine Learning Techniques for the classification of drowsiness and the detection of
-closed, and open eyes in our system. We will use CNN-Inception v3 algorithms. It is the best option for
-the classification of images and object detection. It is thought of as a database of classified objects.
+> We will use Machine Learning Techniques for the classification of drowsiness and the detection of closed, and open eyes in our system. We will use CNN Inception v3 algorithms. It is the best option for the classification of images and object detection. It is thought of as a database of classified objects.
 * Web Application
-We will use Flask for making web application in our system to integrate with the backend of our
-system. Flask is a micro web framework that is written in Python.
+> We will use Flask for making web application in our system to integrate with the backend of our system. Flask is a micro web framework that is written in Python.
 
 #### 4.1.2.1. Software Requirements Specification
 * Python
