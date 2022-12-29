@@ -116,25 +116,25 @@ perform image processing on images.
 In the field of computer vision, object detection is used for applying computer vision algorithms to
 perform detection of an object to an image.
 * Machine Learning
-We will use Machine Learning Techniques for the classification of drowsiness and detection of
-closed, open eyes in our system. We will use CNN-Inception v3 algorithms. It is best option for
-classification of images and object detection. It is thought of as a database of classified objects.
+We will use Machine Learning Techniques for the classification of drowsiness and the detection of
+closed, and open eyes in our system. We will use CNN-Inception v3 algorithms. It is the best option for
+the classification of images and object detection. It is thought of as a database of classified objects.
 * Web Application
-We will use Flask for making web application in our system to integrate with backend of our
-system. Flask is a micro web framework which is written in Python.
+We will use Flask for making web application in our system to integrate with the backend of our
+system. Flask is a micro web framework that is written in Python.
 
 #### 4.1.2.1. Software Requirements Specification
 * Python
 > * Python 3 or higher version
 * Flask: Flask is a micro web framework which is written in Python. It is used for creating web applications.
 * Libraries
-* NumPy: This library is used for working with arrays.
-* Dlib: This library is used for finding the human face and pose of face via facial landmarks.
-* OpenCV: This library is used to get video streaming via Camera.
-* Scikit-learn: This library is used for applying machine learning algorithm. (SVM, Clustering etc.)
-* TensorFlow: This library is used for applying machine learning algorithms. (ANN etc.)
-* Pandas: This library offers different operations for manipulating data.
-* Matplotlib: This library is used for visualization, etc.
+> * NumPy: This library is used for working with arrays.
+> * Dlib: This library is used for finding the human face and pose of face via facial landmarks.
+> * OpenCV: This library is used to get video streaming via Camera.
+> * Scikit-learn: This library is used for applying machine learning algorithm. (SVM, Clustering etc.)
+> * TensorFlow: This library is used for applying machine learning algorithms. (ANN etc.)
+> * Pandas: This library offers different operations for manipulating data.
+> * Matplotlib: This library is used for visualization, etc.
 * Operating System
 > * Windows or Linux
 #### 4.1.2.2. Hardware Requirements Specification
