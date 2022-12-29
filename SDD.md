@@ -39,37 +39,34 @@ system will mostly consist of:
 | User  | Users can be drivers who will drive and provide us with the dataset taken from their videos and make our application good.|
 | Object Detection|The detection of objects is a computer science technology. The computer decides and recognizes what the thing is using visual methods.|
 | Convolutional Neural Network (CNN)|It's a feed-forward artificial neural network with a high level of complexity.|
-|Artificial Neural Network (ANN)|Computer model that processes components that input and outputs results based on predetermined activation functions.|
-|Inception v3| It is used for classification of images and object detection. It is thought of as a database of classified objects|
+|Artificial Neural Network (ANN)|Computer model that processes components that input and output results based on predetermined activation functions.|
+|Inception v3| It is used for the classification of images and object detection. It is thought of as a database of classified objects|
 |SDD|A document that offers a detailed description of the system's design, requirements, and conditions for method execution.|
-|Flask|Flask is used for making web application to integrate with backend. Also, Flask is a micro web framework which is written in Python.|
+|Flask|Flask is used for making web applications to integrate with the backend. Also, Flask is a microweb framework that is written in Python.|
 |Jupyter Notebook|Jupyter Notebook is an opensource development platform for Python.|
-|Object Detection|Object detection is used for applying computer vision algorithms to perform detection of object to image. |
-|OpenCV| This is a library that is used to get video streaming, and provides Computer Vision library.|
-|Scikit-learn |This is a library that is used for applying machine learning algorithm. It includes algorithms like SVM, clustering etc.|
+|Object Detection|Object detection is used for applying computer vision algorithms to perform the detection of an object to an image. |
+|OpenCV| This is a library that is used to get video streaming and provides a Computer Vision library.|
+|Scikit-learn |This is a library that is used for applying machine learning algorithms. It includes algorithms like SVM, clustering, etc.|
 |Tensorflow|This is a library that is used for applying machine learning algorithms. It includes algorithms like ANN etc.|
-|Pandas|This is a pyhton library for offering different operations for manipulating data.|
+|Pandas|This is a Python library for offering different operations for manipulating data.|
+
 # 2. References
-• IEEE Computer Society. (2009). IEEE Standard for Information Technology—Systems Design—
-Software Design Descriptions. IEEE. New York: IEEE. IEEE Std 1016
-• Sommerville, I. (2016). Software engineering. Boston: Pearson Education Limited.
-• Öztürk, M., Küçükmanı̇Sa, A., & Urhan, O. (2022). Drowsiness detection system based on machine
-learning using eye state. Balkan journal of electrical and computer engineering, 10(3), 258-263.
-• Park, S., Pan, F., Kang, S., & Yoo, C. D. (2017). Driver drowsiness detection system based on
-feature representation learning using various deep networks. In Asian Conference on Computer
-Vision (pp. 154-164). Springer, Cham.
-• Santoshi, M. G. (2020). AUTOMATED DRIVER DROWSINESS DETECTION FOR NON 2
-WHEELERS (Doctoral dissertation, Andhra University).
-• BAHARU, B. (2013). DRIVER DROWSINESS DETECTION BY USING WEBCAM.
+* IEEE Computer Society. (2009). IEEE Standard for Information Technology—Systems Design— Software Design Descriptions. IEEE. New York: IEEE. IEEE Std 1016
+* Sommerville, I. (2016). Software engineering. Boston: Pearson Education Limited.
+* Öztürk, M., Küçükmanı̇Sa, A., & Urhan, O. (2022). Drowsiness detection system based on machine learning using eye state. Balkan journal of electrical and computer engineering, 10(3), 258-263.
+* Park, S., Pan, F., Kang, S., & Yoo, C. D. (2017). Driver drowsiness detection system based on feature representation learning using various deep networks. In Asian Conference on Computer Vision (pp. 154-164). Springer, Cham.
+* Santoshi, M. G. (2020). AUTOMATED DRIVER DROWSINESS DETECTION FOR NON-2 WHEELERS (Doctoral dissertation, Andhra University).
+* BAHARU, B. (2013). DRIVER DROWSINESS DETECTION BY USING A WEBCAM.
+
 # 3. Overview of This Document
-We attempted to present a detailed design description of Drowsy Driver Detection System in this
+We attempted to present a detailed design description of the Drowsy Driver Detection System in this
 SDD. As a result, we expressed our system's design assertions. In the first section, we present a brief
 overview of our system and discuss its essential characteristics. We classified the first part as 1.1.
-Purpose and Scope. Glossary 1.2, Stakeholders and Their Concerns 1.3. In the 1.1. Purpose of this
+Purpose and Scope. Glossary 1.2, Stakeholders and Their Concerns 1.3. In 1.1. Purpose of this
 Document section, we indicated what this document seeks to convey, as well as the scope of this
-project. All special terminology used in this report are defined in 1.3. Glossary. Also, in the 2.
+project. All special terminology used in this report is defined in 1.3. Glossary. Also, in the 2.
 Reference part, we indicated references that we used while creating this document.
-Following that, in the 4. System Design part, we revealed our system's full design architecture. It is
+Following that, in the 4. In the system design part, we revealed our system's full design architecture. It is
 divided into three sections: 4.1. Architectural Design and 4.2. User Interface Design, 4.3. Requirement
 Matrix. In 4.1. Architectural Design, we presented many schematics of our system and explained the
 context of the design idea behind the system. The User Interface Design section in 4.2 outlines the
@@ -80,17 +77,20 @@ between system components and requirements for this purpose by describing which 
 achieved by which component. We verified that each need is linked to the required component. As a
 result, this paper will serve as a guideline for drivers to comprehend the Drowsy Driver Detection
 System's overall design architecture.
+
 # 4. System Design
 This part of system design includes the Architectural Design of the system, problem description, and
 it includes which technologies will be used in our project, User Interface Design, and Hardware
-Design. Also, it contains some diagrams such as Sequence Diagram, Activity Diagram, Data Flow
+Design. Also, it contains some diagrams such as Sequence Diagrams, Activity Diagrams, Data Flow
 Diagram, Class Diagram.
+
 ## 4.1. Architectural Design
 To offer a clearer understanding of our architectural design, we explained the challenge,
 technologies employed, and many diagrams in this part. As we discussed in earlier parts, our system
 will perform three major functions. As a result, we will create an architecture that includes these
 duties. The primary construction of the Drowsy Driver Detection System is shown in Figure 1.
 ![Ekran Alıntısı](https://user-images.githubusercontent.com/64971014/209985252-379463ad-fd0b-4ad8-9af7-fb1874d4733a.PNG)
+
 ### 4.1.1. Problem Description
 It is a project that has the capacity to provide a certain amount of improvement to car accidents,
 which are a problem that cannot be ignored around the world. We will try to find solutions to some
@@ -101,45 +101,45 @@ focuses on different features, is expected to provide solutions to technical pro
 problems. This project, integrated with machine learning, can work more autonomously than other
 detection systems. From the moment the driver starts the application, our project will do its best to
 ensure the driver's safety.
+
 ### 4.1.2. Technologies Used
 There are all the software tools we will use in our system below:
-• Python
+* Python
 We use Python for many operations in our system such as Image Processing, Object Detection
 and Machine Learning.
-• Jupyter Notebook
-Jupyter Notebook is an opensource development platform for Python.
-• Image Processing
-In field of computer engineering, image processing is used for applying computer algorithms to
+* Jupyter Notebook
+Jupyter Notebook is an open-source development platform for Python.
+* Image Processing
+In the field of computer engineering, image processing is used for applying computer algorithms to
 perform image processing on images.
-• Object Detection
-In field of computer vision, object detection is used for applying computer vision algorithms to
-perform detection of object to image.
-• Machine Learning
-We will use Machine Learning Techniques for classification of drowsiness and detection of
+* Object Detection
+In the field of computer vision, object detection is used for applying computer vision algorithms to
+perform detection of an object to an image.
+* Machine Learning
+We will use Machine Learning Techniques for the classification of drowsiness and detection of
 closed, open eyes in our system. We will use CNN-Inception v3 algorithms. It is best option for
 classification of images and object detection. It is thought of as a database of classified objects.
-• Web Application
+* Web Application
 We will use Flask for making web application in our system to integrate with backend of our
 system. Flask is a micro web framework which is written in Python.
-### 4.1.2.1. Software Requirements Specification
-• Python
-▪ Python 3 or higher version
-▪ Flask: Flask is a micro web framework which is written in Python. It is used for creating web
-applications.
-• Libraries
-▪ NumPy: This library is used for working with arrays.
-▪ Dlib: This library is used for finding human face and pose of face via facial landmarks.
-▪ OpenCV: This library is used to get video streaming via Camera.
-▪ Scikit-learn: This library is used for applying machine learning algorithm. (SVM, Clustering etc.)
-▪ TensorFlow: This library is used for applying machine learning algorithms. (ANN etc.)
-▪ Pandas: This library offers different operations for manipulating data.
-▪ Matplotlib: This library is used for visualization, etc.
-10
-• Operating System
-▪ Windows or Linux
-### 4.1.2.2. Hardware Requirements Specification
-• Laptop with basic hardware
-• Camera
+
+#### 4.1.2.1. Software Requirements Specification
+* Python
+> * Python 3 or higher version
+* Flask: Flask is a micro web framework which is written in Python. It is used for creating web applications.
+* Libraries
+* NumPy: This library is used for working with arrays.
+* Dlib: This library is used for finding the human face and pose of face via facial landmarks.
+* OpenCV: This library is used to get video streaming via Camera.
+* Scikit-learn: This library is used for applying machine learning algorithm. (SVM, Clustering etc.)
+* TensorFlow: This library is used for applying machine learning algorithms. (ANN etc.)
+* Pandas: This library offers different operations for manipulating data.
+* Matplotlib: This library is used for visualization, etc.
+* Operating System
+> * Windows or Linux
+#### 4.1.2.2. Hardware Requirements Specification
+* Laptop with basic hardware
+* Camera
 ### 4.1.3. Data Flow Diagram
 In figure 2,3,4,5,6 of this section, data flow diagrams are stated.
 ![Ekran Alıntısı2](https://user-images.githubusercontent.com/64971014/209985660-badd2343-9e3c-4281-ac64-c1444bdab852.PNG)
