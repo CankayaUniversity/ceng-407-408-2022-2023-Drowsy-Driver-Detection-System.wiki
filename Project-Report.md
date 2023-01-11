@@ -115,7 +115,7 @@ recent relevant research in the field of Computer engineering.
 ## 2.2. Drowsy Driver Detection
 Using machine learning/deep learning algorithms, there are numerous studies on drowsy
 driving detection systems. The two types of monitoring systems that make up the real-time
-detection system are those that are the driver- and vehicle-oriented. Using information gathered by
+detection systems are those that are driver- and vehicle-oriented. Using information gathered by
 the car's sensors, such as the location of the vehicle in the lane, steering wheel motions, pedal
 pressure, and other factors, the car-oriented device analyzes the driver's habits to determine
 whether the driver is sleepy or not. The driver-oriented system uses facial traits to detect sleepiness.
@@ -142,8 +142,8 @@ we are talking. In the article in [13], unlike the others, ANN combined with DFT
 articles in [18] used artificial neural networks (ANN), support vector machines (SVM), and
 adaptive boosting to improve accuracy of model. As a final example, the article in [7] can be given.
 QDNN (Quantum Dot Neural Network) algorithm was used to achieve the desired results. In short,
-different algorithms can be used according to the purpose of the article. Figure-1 can be shown in
-the below that you can examine results of articles.
+different algorithms can be used according to the purpose of the article. Figure 1 can be shown in
+below where you can examine the results of the articles.
 ![Ekran Alıntısı1](https://user-images.githubusercontent.com/64971014/210825717-8698e93d-ac1b-4ab1-9d2a-b4b0a0f0f207.PNG)
 
 ### 2.2.1. Challenges of Drowsy Driver Detection System
@@ -154,14 +154,14 @@ anticipate them. Some of the problems that may occur in the project are:
 • Errors that may occur while performing Face Recognition
 If these problems occur, they will be tried to be overcome with different engineering methods and
 the project will be successful.
-###2.2.1.1. Finding Appropriate Dataset and Pre-defined Dataset Problems
+#### 2.2.1.1. Finding Appropriate Dataset and Pre-defined Dataset Problems
 This problem has been mentioned in most articles used in the literature. Every dataset
 published so far has issues or deficiencies, albeit different from each other. For instance, no videos
 were taken in the dark in one, or a data set was not created for individuals using glasses in the other. Due to these problems, when the system encounters such data, the accuracy value will
 decrease, and its reliability will decrease. To avoid such issues, both the datasets in the literature
 are used, and a dataset created by us is intended to be used in our project. Thus, we will bring a
 new dataset to the literature and try to increase the evaluation values of the project.
-###2.2.1.2. Face Recognition Problem
+#### 2.2.1.2. Face Recognition Problem
 While using the obtained datasets, the videos will be framed by different libraries used for
 computer vision such as OpenCV. It is aimed to make face detection on the obtained frames.
 However, the fact that the person in the photo has glasses or the photos are taken in dark
@@ -177,18 +177,18 @@ be added or added. In addition, this project will be developed in python languag
 libraries such as Scikit-learn, Keras, Tensorflow, PyTorch, and YOLO will be used. Some of the
 methods and libraries mentioned here need to be explained and detailed. In another part, we will
 examine different methods and libraries.
-###2.2.2.1. CNN
+#### 2.2.2.1. CNN
 For picture identification, CNN, or the Convolutional Neural Network object detection
 technique, is utilized. In this approach, we choose distinct areas from various portions of a picture
 and attempt to categorize the presence of an item in that region. The CNN algorithm, on the other
 hand, can only select a restricted number of areas. 
-###2.2.2.2. YOLO
+#### 2.2.2.2. YOLO
 The YOLO (You Only Look Once) algorithm is quite different from prior approaches. It has
 been taught to do bounding box prediction and classification simultaneously. As a result, the
-YOLO algorithm is quicker than the CNN method. However, YOLO has similarities with earlier algorithms. It also has certain disadvantages. Because each grid may only have two bounding boxes, YOLO may fail if items are too close together. Furthermore, because to spatial constraints,
+The YOLO algorithm is quicker than the CNN method. However, YOLO has similarities with earlier algorithms. It also has certain disadvantages. Because each grid may only have two bounding boxes, YOLO may fail if items are too close together. Furthermore, because to spatial constraints,
 it has difficulty identifying tiny objects
 
-### 2.2.2.3. Sckit-learn, Keras and Tensorflow
+#### 2.2.2.3. Sckit-learn, Keras, and Tensorflow
 Scikit-learn is a popular Python tool for data research and machine learning. It supports a
 wide range of operations and offers a variety of algorithms. Scikit-learn also includes
 documentation for its classes, methods, and functions, as well as the algorithms that are employed.
@@ -201,8 +201,8 @@ Keras is a deep learning package that works atop the previously stated TensorFlo
 Python package that does not define nearly any deep learning model. It is a high-level neural
 network API that can be used with not just TensorFlow but also Theano and CNTK.
 
-### 2.2.2.4. RNN- LSTM
-The results of people's experiences and activities provide some opportunity for learning. To
+#### 2.2.2.4. RNN- LSTM
+The results of people's experiences and activities provide some opportunities for learning. To
 move on, these inferences are stored in memory and reused as necessary. In neural networks, fresh
 outputs are produced and stored in memory while some inputs are used repeatedly as needed.
 Traditional neural networks lack a system for remembering previously learned information.
@@ -221,12 +221,12 @@ focused on 3 basic features. There are 3 basic measurement techniques used to de
 driver detection system. These are Image measure, biological measure, and vehicle measure. First,
 let's examine the image measure techniques, which we will also use.
 ### 2.3.1. Image Measure on Drowsy Driver Detection
-It is aimed to conclude by focusing on the face and eye features through photography. They
+It is aimed to conclude by focusing on the facial and eye features through photography. They
 try to examine the driver's drowsiness with different algorithms (like CNN-LSTM). In addition,
 factors such as blinking and yawning are also used, apart from the state of the plain and face and
 the state of the eyes.
 ### 2.3.2. Biological Measure on Drowsy Driver Detection
-Psychological-Biological scales that can be obtained by methods such as EEG, and the other
+Psychological-Biological scales can be obtained by methods such as EEG, and the other
 is physical scales that focus on facial, mouth, and body movements. Some models give very good
 results in both. These sibyls are one of the methods used to further strengthen the system for drowsy
 driver detection systems. Examples of these signals are factors such as brain activity, heart rate,
@@ -235,7 +235,7 @@ Image method. Examples of these methods are EEG, ECG, and PPG. In short, to be c
 examines and categorizes brain signals. ECG examines the electrical activity on the skin. PPG, on
 the other hand, focuses on factors such as cam pressure and oxygen content. Again, algorithms
 such as LSTM can be used with these data.
-### 2.3.3. Vehicle Based Measure on Drowsy Driver Detection
+### 2.3.3. Vehicle-Based Measure on Drowsy Driver Detection
 These measurements focus on the analysis and study of driving patterns. That is, situations
 such as tire movements are examined. But it is not very preferred to be used alone. It is generally
 used in conjunction with other measurement methods. Examples of these measurements are the
@@ -245,10 +245,10 @@ the diversity of the datasets. Some datasets only contain images in bright envir
 In short, data set selection is of great importance. Generally, NTHU Drowsy Driver Detection
 (NTHU-DDD) Dataset has been used in the literature. For example, this dataset is used in the
 article in [5]. Also, in the article in [1], YawdDD and NTHU are used together, because those
-datasets are a large content dataset. In [15], [16] articles, different datasets are used for different
+datasets are large content datasets. In [15], and [16] articles, different datasets are used for different
 purposes. After a general explanation, we move on to the part where we will examine in detail
 some of the articles that we consider very important and selected from the general literature review.
-Figure-1 can be shown in the below that you can examine.
+Figure 1 can be shown below which you can examine.
 ![Ekran Alıntısı2](https://user-images.githubusercontent.com/64971014/210826605-69c37f0e-d8ca-4c8d-b55d-a5019359d3f8.PNG)
 ## 2.4. Top Papers
 Although each article has valuable information, we selected some of the "top papers" from
@@ -268,13 +268,13 @@ Neural Networks (CNN)-KCF (MC-KCF) algorithm was used to obtain better results i
 that the KCF algorithm cannot detect. Another method used is CNN. They used CNN to detect the
 state of the eyes. In short, human face tracking is done with the help of MC-KCF from the data
 obtained from the video stream. Then, feature extraction is performed, including mouth and eyes.
-As the last stage, there is the evaluation part.
+The last stage, there is the evaluation part.
 In the article [3], they tried to make a real-time application using CNN. Accuracy has been
 tried to be increased and the algorithm has been tried to be accelerated as much as possible. Also,
 a Fully Designed Neural Network (FD-NN), Transfer Learning in VGG16 and VGG19 with extra
 designed layers (TL-VGG) were used to make eye status classification. Considering the scarcity
 of the dataset on eye closure detection in the literature, a different dataset (mixture dataset of ZJU)
-is presented in the article. It has been used as 3 category drowsiness detectors as Vehicle-based,
+is presented in the article. It has been used as 3 categories drowsiness detectors as Vehicle-based,
 Signal-based and Facial feature-based. In the decision-making phase, unlike other articles, they
 adjusted the system according to the actual psychological values. For example, for a healthy
 person, blinking is between 100-400 ms. If this number increases to 1 second, it is perceived by
@@ -287,7 +287,7 @@ used supervised learning algorithms in the literature were tried to detect drows
 was used for eye-based drowsiness detection. In the article, SVM is used for mouth and yawning
 classification. The main purpose of using SVM is to reduce the cost. For different situations such
 as poor lighting, the driver wearing classes, and the Driver with a mustache, experiments were
-made according to each categories mentioned above. The most appropriate category for each
+made according to each category mentioned above. The most appropriate category for each
 situation was found, providing a basis for further research. Although mainly focused on SVM,
 CNN and HMM are also used. The differences between them are revealed, so HMM shows a less
 error rate, but both CNN and HMM are slow in training and expensive as compared to the SVM
@@ -297,13 +297,13 @@ further research.
 In the article [5], deep architecture called deep drowsiness detection is proposed. This structure includes 3 deep networks to obtain environmental variations and learn local facial
 movements and head gestures. The results of these 3 networks are combined with softmax. An
 accuracy of around 73.06% was achieved. The networks used are AlexNet, VGG-FaceNet, and
-FlowImageNet. It was used to collect features related to AlexNet drowsiness. VGG-FaceNet has
+FlowImageNet. It was used to collect features related to AlexNet's drowsiness. VGG-FaceNet has
 been used to obtain facial features for different situations such as ethnicities, and hairstyles.
 FlowImageNet was used to find out whether facial and head movements from sequential images
 were related to drowsiness. Every three networks are independently fine-tuned for multi-class
 drowsiness classification. In addition, 2 different ensemble strategies were used. One of them is
 independently averaged architecture (IAA), and the other is feature-fused architecture (FFA). The
-NTH Drowsy Driver Detection dataset is used in the article.
+The NTH Drowsy Driver Detection dataset is used in the article.
 In another article [1], studies were carried out on 2 different datasets. These are the YawdDD
 and NthuDDD datasets. Unlike other articles, it is recommended by the authors to use Multitasking Convolutional Neural Network (ConNN*) to find drowsiness in this article. As a feature
 of this algorithm, both eye and mouth information can be categorized at the same time. This feature
@@ -313,10 +313,10 @@ sneezes are used to assess driver fatigue (FOM). As a result of this study, a ve
 98.81% was obtained. The proposed system can simulate how the interaction between the mouth,
 eyes, and face.
 This article [11] explains the technology developed to detect drowsy behavior based on the
-result that drowsy driver exhibits more drowsy behavior. Since it is difficult to measure
+result that a drowsy driver exhibits more drowsy behavior. Since it is difficult to measure
 physiological signals in the developed behavior detection technology, it is preferred to use driving
 information. Driving information was obtained from experiments using simulators. The input
-parameters used consist of lateral acceleration, longitudinal acceleration, steering angles. These
+parameters used consist of lateral acceleration, longitudinal acceleration, and steering angles. These
 parameters were investigated in different time periods. ANN and RF were used as algorithms. It
 turned out that the RF algorithm is better at examining data sets than the ANN algorithm. The
 studies conducted in the article provided a high accuracy of 84.8% and it was concluded that it can
@@ -333,10 +333,10 @@ According to the research [12], 23.5% of traffic accidents were caused by the dr
 sleepy. This article focuses on two models to find a solution to this problem. Two models are
 proposed in this research. The first model can determine whether a driver is sleepy. The first model
 is successful in detecting whether the driver is drowsy, while the second Model is designed to
-detect if the driver yawns, blinks or speaks. A total of 12 different situations were detected and
+detect if the driver yawns, blinks, or speaks. A total of 12 different situations were detected and
 defined by the second model. Indicators showing that the driver is sleepy are defined using
 multitask learning. The accuracy of the model was 92.40%. The second model is a multi-class
-model that can recognize the driver's condition, such as whether they are chatting, blinking, or
+the model that can recognize the driver's condition, such as whether they are chatting, blinking or
 yawning. Driver drowsiness signs are discovered through multitasking learning.
 In the last article [6], a different parameter was used compared to other articles. Gold standard
 brain bio-physiological signal and facial expression data were used to detect early drowsiness.
@@ -444,7 +444,7 @@ Requirements Specification for drowsiness detection.
 ### 3.1.2. Scope of the Project
 Our project is aimed to make an application that will determine the state of sleep by examining
 the state and movement of the user. This determination will not be based solely on the application
-of computer vision. Of course, there will be an instant eye, mouth, and face detection, but it is
+of computer vision. Of course, there will be instant eye, mouth, and face detection, but it is
 aimed to use machine learning while eyes detection. In mouth detection, using facial points
 obtained through different libraries such as dlib, the number of yawning will be counted instantly,
 and a warning will be given to the user after passing a certain threshold. Just keeping the user's
@@ -466,9 +466,9 @@ Overview of Functional Requirements will be mentioned.
 
 ### 3.1.3.1. Product Perspective
 Our project includes different computer science concepts: detection algorithms (Yawning
-detection method, Eye blink monitoring method), machine algorithms and computer vision. We
+detection method, Eyeblink monitoring method), machine algorithms, and computer vision. We
 will use many programming languages for these strategies, including Python and C#. Furthermore,
-different algorithms (YOLO, CNN and so on), libraries (Flask, Scikit-learn, Keras, and
+different algorithms (YOLO, CNN, and so on), libraries (Flask, Scikit-learn, Keras, and
 Tensorflow), and IDEs (Jupyter Notebook, Spyder, Kagle) are utilized in the development process.
 Different algorithms and different IDEs can be used for different situations. Because, as we saw in
 the literature review, there are multiple algorithms used. No matter how much CNN we said we
@@ -476,17 +476,17 @@ would use, we believe that using pre-trained models such as Inception and VGG th
 learning can give us better results in developing our application. We will not only do detection but
 also turn our project into a web application on a web platform. We will make an application that
 users will want to use, both in terms of usability and appearance.
-### 3.1.3.2. Glossary (Definitions, Acronyms, and Abbreviations)
+#### 3.1.3.2. Glossary (Definitions, Acronyms, and Abbreviations)
 ![Ekran Alıntısı3](https://user-images.githubusercontent.com/64971014/210827454-894f8225-650f-4947-a575-61d076bf8d0e.PNG)
 ![Ekran Alıntısı4](https://user-images.githubusercontent.com/64971014/210827478-751ee74e-9feb-438c-8e8c-69db1a384264.PNG)
 
-### 3.1.3.3. Overview of Functional Requirements
+#### 3.1.3.3. Overview of Functional Requirements
 ![Ekran Alıntısı5](https://user-images.githubusercontent.com/64971014/210827602-b3a368e4-af0c-4332-a09a-4ef83fa3c11c.PNG)
 
-###  3.1.3.4. Product Functions
+####  3.1.3.4. Product Functions
 This section will explain the basic functions that will be used in the project. These functions
 will be explained in more detail later in the srs document.
-*  Detection of Face, Eye and Mouth: In this part, the face frames of the driver will be
+*  Detection of Face, Eye, and Mouth: In this part, the face frames of the driver will be
 obtained thanks to libraries such as OpenCV, dlib. Thanks to these frames, the system will
 perform the other requirements by applying classification. It is one of the most important
 parts of the project.
@@ -499,17 +499,17 @@ on the road and regain herself.
 * Classification of Driver’s Status: The pre-trained model will be applied on the available
 frames. As a result of this application, it will be discovered whether the user is drowsy, and
 after these actions, a warning will be sent to the alert system so that he can act.
-### 3.1.3.5. User Classes and Characteristics
-### 3.1.3.5.1.Driver
+#### 3.1.3.5. User Classes and Characteristics
+##### 3.1.3.5.1.Driver
 The driver is the person responsible for driving the car. The image will be taken by the camera
 system. The driver is the person whose image will be processed by the other system and drowsiness
-detection will be made. The tasks of driver are given below:
+detection will be made. The tasks of the driver are given below:
 *  Driving a car
 * Starting the application
-###  3.1.3.5.2.System
+#####  3.1.3.5.2.System
 It is the characteristic system that will do the main operations of the application. All face
 detection operations, warning operations, and making the camera shoot video are part of the trained
-model. It constitutes the main and very important part of the project. Tasks of the system are given
+model. It constitutes the main and significant part of the project. Tasks of the system are given
 below:
 * Face recognition system
 * Implementation of the trained model
@@ -520,7 +520,7 @@ below:
 * Activation of the warning system in case of detected drowsiness
 * Ensuring system recovery in any system error
 
-### 3.1.3.6. Constraints
+#### 3.1.3.6. Constraints
 This system starts to take a video of the driver after startup. The frames obtained from this
 video; it tries to predict the driver's condition with the help of pre-trained models. According to
 this prediction result, the system may give an alert. That is, the system decides for itself whether
@@ -543,7 +543,7 @@ an alert about the identification.
 * The model we will develop for this project strongly depends on ambient light.
 * Face, eye detection etc. are strongly dependence on distance of camera from driver face
 
-### 3.1.3.7. Dependency and Assumptions
+##### 3.1.3.7. Dependency and Assumptions
 We will assume that this system is used under some the following assumptions and
 dependencies.
 * The device is connected to an integrated camera system in the car.
@@ -553,18 +553,18 @@ dependencies.
 
 ### 3.2.1. Detailed Description of Functional Requirements
 
-### 3.2.1.1. Use Case Diagram
+#### 3.2.1.1. Use Case Diagram
 
 ![Ekran Alıntısı6](https://user-images.githubusercontent.com/64971014/210828413-806524f4-119c-4f24-a9e4-8b059b996bed.PNG)
 
-### 3.2.1.2. Use Cases
+#### 3.2.1.2. Use Cases
 
-### 3.2.1.2.1.Driver Use Cases
+##### 3.2.1.2.1.Driver Use Cases
 
 ![Ekran Alıntısı7](https://user-images.githubusercontent.com/64971014/210828692-c7c00f3c-a042-475e-a632-b6c3107690ad.PNG)
 ![Ekran Alıntısı8](https://user-images.githubusercontent.com/64971014/210828709-3722a86a-6731-4ace-8bb3-bada905b28e3.PNG)
 
-### 3.2.1.2.2. System Use Cases
+##### 3.2.1.2.2. System Use Cases
 ![Ekran Alıntısı9](https://user-images.githubusercontent.com/64971014/210829270-f9a830ca-eb67-474f-9dc3-04c91d6fd935.PNG)
 ![Ekran Alıntısı10](https://user-images.githubusercontent.com/64971014/210829275-863115a5-f8c8-485a-99cf-0d6b5fafe137.PNG)
 ![Ekran Alıntısı11](https://user-images.githubusercontent.com/64971014/210829280-2d64403e-ab2f-4e7c-b7dc-203bed9c6596.PNG)
@@ -576,19 +576,19 @@ dependencies.
 
 ### 3.2.2. Non-Functional Requirements
 
-### 3.2.2.1. Performance Requirements
+#### 3.2.2.1. Performance Requirements
 
 ![Ekran Alıntısı17](https://user-images.githubusercontent.com/64971014/210829534-1d4cc2fb-3cf0-4e39-b429-dcd500108c71.PNG)
 
-### 3.2.2.2. Safety Requirements
+#### 3.2.2.2. Safety Requirements
 
 ![Ekran Alıntısı18](https://user-images.githubusercontent.com/64971014/210829666-ae8930e3-a78b-49e5-ac32-de359eb37392.PNG)
 
-### 3.2.2.3. Security Requirements
+#### 3.2.2.3. Security Requirements
 
 ![Ekran Alıntısı19](https://user-images.githubusercontent.com/64971014/210829772-2a869b93-f4ba-4bb1-b821-75f1e6c8a1ca.PNG)
 
-### 3.2.2.4. Software Quality Attributes
+#### 3.2.2.4. Software Quality Attributes
 
 ![Ekran Alıntısı20](https://user-images.githubusercontent.com/64971014/210829893-e1e8691e-7729-4a22-98e8-0339de479ae5.PNG)
 
@@ -606,15 +606,14 @@ from python language. In general, our system includes a camera system, detection
 classification system, and alert system. We will take help from the OpenCV library and the Dlib
 library for the Camera and Detection system. OpenCV will be used for both object detection and
 face detection. The dlib library will act as an auxiliary library for face detection. For the
-Classification system, it is possible to use the CNN-Inception v3 algorithm included in the
+The classification system, it is possible to use the CNN-Inception v3 algorithm included in the
 TensorFlow library. It can be replaced with a better algorithm in future development stages. For
 the alert system, help will be taken from the libraries in python. The Flask framework will be used
 for a web application. It is considered to use this framework as it will be easier to integrate with
 Python. These techniques will be explained in detail in later sections.
 ### 4.1.1. Purpose of This Document
 This document outlines what needs to be done and how the system can be built. As a result,
-the paper includes all the interfaces, diagrams, and interactions that we used during the
-project'sxdevelopment.
+the paper includes all the interfaces, diagrams, and interactions that we used during the development of the project.
 ### 4.1.2. Scope of the Project
 Our project scope is to create an application that analyzes the user's behavior and status to
 identify their current level of sleep. The use of computer vision will not be the only factor
@@ -634,14 +633,14 @@ detection considering various environmental factors. Our system will mostly cons
 ![Ekran Alıntısı21](https://user-images.githubusercontent.com/64971014/210830349-298f8bb0-b052-4ccd-91d3-7250cdd437a6.PNG)
 ![Ekran Alıntısı22](https://user-images.githubusercontent.com/64971014/210830429-b7014a89-97af-4e03-bc4c-027972d02378.PNG)
 ### 4.1.4. Overview of This Document
-We attempted to present a detailed design description of Drowsy Driver Detection System in
+We attempted to present a detailed design description of the Drowsy Driver Detection System in
 this SDD. As a result, we expressed our system's design assertions. In the first section, we present
 a brief overview of our system and discuss its essential characteristics. We classified the first part
-as 1.1. Purpose and Scope. Glossary 1.2, Stakeholders and Their Concerns 1.3. In the 1.1. Purpose
+as 1.1. Purpose and Scope. Glossary 1.2, Stakeholders and Their Concerns 1.3. In 1.1. Purpose
 of this Document section, we indicated what this document seeks to convey, as well as the scope
-of this project. All special terminology used in this report are defined in 1.3. Glossary. Also, in the
+of this project. All special terminology used in this report is defined in 1.3. Glossary. Also, in the
 2. Reference part, we indicated references that we used while creating this document.
-Following that, in the 4. System Design part, we revealed our system's full design architecture.
+Following that, in the 4. The system Design part, we revealed our system's full design architecture.
 It is divided into three sections: 4.1. Architectural Design and 4.2. User Interface Design, 4.3.
 Requirement Matrix. In 4.1. Architectural Design, we presented many schematics of our system
 and explained the context of the design idea behind the system. The User Interface Design section
@@ -653,10 +652,10 @@ which requirement is achieved by which component. We verified that each need is 
 required component. As a result, this paper will serve as a guideline for drivers to comprehend the
 Drowsy Driver Detection System's overall design architecture
 ## 4.2. System Design
-This part of system design includes the Architectural Design of the system, problem
+This part of system design includes the Architectural Design of the system and problem
 description, and it includes which technologies will be used in our project, User Interface Design,
 and Hardware Design. Also, it contains some diagrams such as Sequence Diagram, Activity
-Diagram, Data Flow Diagram, Class Diagram.
+Diagram, Data Flow Diagram, and Class Diagram.
 ###  4.2.1. Architectural Design
 
 To offer a clearer understanding of our architectural design, we explained the challenge,
@@ -667,7 +666,7 @@ these duties. The primary construction of the Drowsy Driver Detection System is 
 
 ![Ekran Alıntısı23](https://user-images.githubusercontent.com/64971014/210830766-5ec4eeca-cefc-4a47-a765-44263d3d5996.PNG)
 
-### 4.2.1.1. Problem Description
+#### 4.2.1.1. Problem Description
 It is a project that has the capacity to provide a certain amount of improvement to car
 accidents, which are a problem that cannot be ignored around the world. We will try to find
 solutions to some problems in this project, which we set out to obtain a better result than other
@@ -677,117 +676,117 @@ system. Our project, which also focuses on different features, is expected to pr
 technical problems such as data set problems. This project, integrated with machine learning, can
 work more autonomously than other detection systems. From the moment the driver starts the
 application, our project will do its best to ensure the driver's safety.
-### 4.2.1.2. Technologies Used
+#### 4.2.1.2. Technologies Used
 There are all the software tools we will use in our system below:
 * Python
 * We use Python for many operations in our system such as Image Processing, Object
 Detection and Machine Learning.
 * Jupyter Notebook
- Jupyter Notebook is an opensource development platform for Python.
+ Jupyter Notebook is an open-source development platform for Python.
 * Image Processing
- In field of computer engineering, image processing is used for applying computer
+ In the field of computer engineering, image processing is used to apply computer
 algorithms to perform image processing on images.
 * Object Detection
- In field of computer vision, object detection is used for applying computer vision
-algorithms to perform detection of object to image.
+ In the field of computer vision, object detection is used for applying computer vision
+algorithms to perform the detection of an object to an image.
 * Machine Learning
-We will use Machine Learning Techniques for classification of drowsiness and
-detection of closed, open eyes in our system. We will use CNN-Inception v3
-algorithms. It is best option for classification of images and object detection. It is
+We will use Machine Learning Techniques for the classification of drowsiness and
+the detection of closed, and open eyes in our system. We will use CNN-Inception v3
+algorithms. It is the best option for the classification of images and object detection. It is
 thought of as a database of classified objects.
 * Web Application
- We will use Flask for making web application in our system to integrate with backend
-of our system. Flask is a micro web framework which is written in Python.
-### 4.2.1.2. Technologies Used
+ We will use Flask for making web applications in our system to integrate with the backend
+of our system. Flask is a micro web framework that is written in Python.
+#### 4.2.1.2. Technologies Used
 There are all the software tools we will use in our system below:
 * Python
  We use Python for many operations in our system such as Image Processing, Object
 Detection and Machine Learning.
 * Jupyter Notebook
- Jupyter Notebook is an opensource development platform for Python.
+ Jupyter Notebook is an open-source development platform for Python.
 * Image Processing
- In field of computer engineering, image processing is used for applying computer
+ In the field of computer engineering, image processing is used for applying computer
 algorithms to perform image processing on images.
 * Object Detection
- In field of computer vision, object detection is used for applying computer vision
-algorithms to perform detection of object to image.
+ In the field of computer vision, object detection is used for applying computer vision
+algorithms to perform the detection of an object to an image.
 * Machine Learning
- We will use Machine Learning Techniques for classification of drowsiness and
-detection of closed, open eyes in our system. We will use CNN-Inception v3
-algorithms. It is best option for classification of images and object detection. It is
+ We will use Machine Learning Techniques for the classification of drowsiness and
+the detection of closed, and open eyes in our system. We will use CNN-Inception v3
+algorithms. It is the best option for the classification of images and object detection. It is
 thought of as a database of classified objects.
 * Web Application
- We will use Flask for making web application in our system to integrate with backend
-of our system. Flask is a micro web framework which is written in Python.
+ We will use Flask for making web applications in our system to integrate with backend
+of our system. Flask is a micro web framework that is written in Python.
  OpenCV: This library is used to get video streaming via Camera.
- Scikit-learn: This library is used for applying machine learning algorithm. (SVM,
+ Scikit-learn: This library is used for applying machine learning algorithms. (SVM,
 Clustering etc.)
  TensorFlow: This library is used for applying machine learning algorithms. (ANN etc.)
  Pandas: This library offers different operations for manipulating data.
  Matplotlib: This library is used for visualization, etc.
 * Operating System
  Windows or Linux
-###  4.2.1.2.2.Hardware Requirements Specification
+#####  4.2.1.2.2.Hardware Requirements Specification
 * Laptop with basic hardware
 * Camera
-### 4.2.1.3. Data Flow Diagram
-In figure 2,3,4,5,6 of this section, data flow diagrams are stated.
+#### 4.2.1.3. Data Flow Diagram
+In Figures 2,3,4,5,6 of this section, data flow diagrams are stated.
 
  
 ![Ekran Alıntısı24](https://user-images.githubusercontent.com/64971014/210831735-786d4490-4383-4536-bd54-a54416ba2f09.PNG)
 ![Ekran Alıntısı25](https://user-images.githubusercontent.com/64971014/210831759-cfdf3d0c-fd28-4569-97c1-e5c1a515a05f.PNG)
 ![Ekran Alıntısı26](https://user-images.githubusercontent.com/64971014/210831763-b505d047-2206-4d94-9cd0-8e0a10bac6a6.PNG)
-### 4.2.1.4. Activity Diagram
+#### 4.2.1.4. Activity Diagram
 
-In figure 7, activity diagram is shown.
+In figure 7, the activity diagram is shown.
 
 
 ![Ekran Alıntısı27](https://user-images.githubusercontent.com/64971014/210831928-08d0e4ba-363f-42d4-b1af-116ac4441f03.PNG) 
 
-### 4.2.1.5. Class Diagram
+#### 4.2.1.5. Class Diagram
 
 In figure 8, class diagram is shown.
 
 
 ![Ekran Alıntısı28](https://user-images.githubusercontent.com/64971014/210832202-24d3dc3e-6a4c-47f8-99e9-56bf98719438.PNG)
-### 4.2.1.6. Sequence Diagram
+#### 4.2.1.6. Sequence Diagram
 
 
-In figure 9, activity diagram is stated.
+In figure 9, an activity diagram is stated.
 
 ![Ekran Alıntısı29](https://user-images.githubusercontent.com/64971014/210832176-3e6d88be-44e5-4d39-9204-569a69098c07.PNG)
 ### 4.2.2.User Interface Design
-### 4.2.2.1. Login Page
+#### 4.2.2.1. Login Page
 
 ![Ekran Alıntısı30](https://user-images.githubusercontent.com/64971014/210832344-a47ae291-6935-4bee-a2e0-a3cf329eebdd.PNG)
 
-In the figure above, there is the login page of our application. Driver must login before using
+In the figure above, there is the login page of our application. Driver must log in before using
 our app. After this entry, the processes will start automatically. It is designed so that the user can
 use it easily and get used to it immediately. Thanks to this design, it is aimed to attract the attention
-of the user to the system and to increase the efficiency.
+of the user to the system and to increase its efficiency.
 #### 4.2.2.2. Password Page
 ![Ekran Alıntısı31](https://user-images.githubusercontent.com/64971014/210832498-c2a6887e-cf07-4608-aa20-5188eeb9e563.PNG)
 
 In this figure, the system is the interface to be used to enable the driver to log in again when
 an error occurs in any input
 
-### 4.2.2.3. Detection Page
+#### 4.2.2.3. Detection Page
 
 ![Ekran Alıntısı32](https://user-images.githubusercontent.com/64971014/210832694-fbf2160a-3fef-4de8-bb3d-d2641b79f9ce.PNG)
 
 This part is the main part of the application. There is a section where the classification and
 detection results are shown, and even the values and warning system according to these results. It
-is a very important interface for the system. It is designed simple so that the user can easily perceive
+is a very important interface for the system. It is designed simply so that the user can easily perceive
 the alert system in any situation.
 
-### 4.2.2.4. Create Account Page
+#### 4.2.2.4. Create Account Page
 
 ![Ekran Alıntısı33](https://user-images.githubusercontent.com/64971014/210832848-babf3bf2-3003-4398-94b2-730cca7e6ed8.PNG)
 
 In the figure above, there is the create account page of our application. Driver must create an
-account before loginning our app. After this entry, the system will direct user to login page
+account before loginning our app. After this entry, the system will direct the user to the login page
 automatically. It is designed so that the user can use it easily and get used to it immediately. Thanks
-to this design, it is aimed to attract the attention of the user to the system and to increase the
+to this design, it is aimed to attract the attention of the user to the system and to increase its
 efficiency.
 
 ## 4.3. Requirements Matrix
