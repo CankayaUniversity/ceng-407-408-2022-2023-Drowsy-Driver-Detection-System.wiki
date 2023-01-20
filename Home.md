@@ -28,6 +28,5 @@
 
 [Project Report(PDF)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Drowsy-Driver-Detection-System/files/10367285/ProjectReport_Group1_CENG407.pdf)
 
-[Project Presentation]
-[CENG 407 DROWSY DRIVER DETECTION SYSTEM.pdf](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Drowsy-Driver-Detection-System/files/10466569/CENG.407.DROWSY.DRIVER.DETECTION.SYSTEM.pdf)
+[Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Drowsy-Driver-Detection-System/files/10466569/CENG.407.DROWSY.DRIVER.DETECTION.SYSTEM.pdf)
 
