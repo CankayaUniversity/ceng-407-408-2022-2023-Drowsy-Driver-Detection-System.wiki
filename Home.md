@@ -10,6 +10,7 @@
 
 [Volkan Mazlum](https://github.com/VolkanMazlum) 201811045
 
+
 ### CONTENTS
 ***
 [Project Work Plan](https://docs.google.com/spreadsheets/d/1_vlsVRGV4JqH9vNCoYmZSGsQj7c4yKenXmjYqZSSOdw/edit?usp=sharing)
@@ -22,9 +23,7 @@
 
 [Project Web Page](https://tongalbahu.wixsite.com/drowsinessdetection)
 
-
 [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Drowsy-Driver-Detection-System/wiki/Project-Report)
-
 
 [Project Report(PDF)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Drowsy-Driver-Detection-System/files/10367285/ProjectReport_Group1_CENG407.pdf)
 
