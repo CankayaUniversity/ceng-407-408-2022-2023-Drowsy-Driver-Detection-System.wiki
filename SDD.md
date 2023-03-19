@@ -26,11 +26,11 @@ determined by keeping their eyes closed for an extended period. In this area, nu
 underway. Instead of just focusing on eye issues, we want to create a system that works with the car.
 Additionally, it aims to enhance sleepiness detection considering various environmental factors. Our
 system will mostly consist of:
-• Face Detection for checking drowsiness
-• Eye, Mouth Detection for checking yawning and drowsiness
-• Classification with Machine Learning Model
-• Alert System for avoiding drowsiness
-## 1.2. Glossary, Definition and Acronyms
+* Face Detection for checking drowsiness
+* Eye, Mouth Detection for checking yawning and drowsiness
+* Classification with Machine Learning Model
+* Alert System for avoiding drowsiness
+## 1.2. Glossary, Definition, and Acronyms
 | Term   | Definition |
 | --------------------------------------------------| -------------------------------------------------------------------------------|
 | Actor | An actor can be a user like a driver. It can be also another software system that interacts with the system|
@@ -49,6 +49,7 @@ system will mostly consist of:
 |Scikit-learn |This is a library that is used for applying machine learning algorithms. It includes algorithms like SVM, clustering, etc.|
 |Tensorflow|This is a library that is used for applying machine learning algorithms. It includes algorithms like ANN etc.|
 |Pandas|This is a Python library for offering different operations for manipulating data.|
+|GANs|Generative Adversarial Networks (GANs) have revolutionized the field of machine learning by providing a way to create synthetic data that closely resembles real-world examples.|
 
 # 2. References
 * IEEE Computer Society. (2009). IEEE Standard for Information Technology—Systems Design— Software Design Descriptions. IEEE. New York: IEEE. IEEE Std 1016
@@ -111,16 +112,16 @@ There are all the software tools we will use in our system below:
 * Image Processing
 > In the field of computer engineering, image processing is used for applying computer algorithms to perform image processing on images.
 * Object Detection
-> In the field of computer vision, object detection is used for applying computer vision algorithms to perform detection of an object to an image.
+> In the field of computer vision, object detection is used for applying computer vision algorithms to perform the detection of an object to an image.
 * Machine Learning
 > We will use Machine Learning Techniques for the classification of drowsiness and the detection of closed, and open eyes in our system. We will use CNN Inception v3 algorithms. It is the best option for the classification of images and object detection. It is thought of as a database of classified objects.
 * Web Application
-> We will use Flask for making web application in our system to integrate with the backend of our system. Flask is a micro web framework that is written in Python.
+> We will use Flask for making a web application in our system to integrate with the backend of our system. Flask is a micro web framework that is written in Python.
 
 #### 4.1.2.1. Software Requirements Specification
 * Python
 > * Python 3 or higher version
-* Flask: Flask is a micro web framework which is written in Python. It is used for creating web applications.
+* Flask: Flask is a micro web framework that is written in Python. It is used for creating web applications.
 * Libraries
 > * NumPy: This library is used for working with arrays.
 > * Dlib: This library is used for finding the human face and pose of face via facial landmarks.
@@ -135,24 +136,24 @@ There are all the software tools we will use in our system below:
 * Laptop with basic hardware
 * Camera
 ### 4.1.3. Data Flow Diagram
-In figure 2,3,4,5,6 of this section, data flow diagrams are stated.
+In figures 2,3,4,5,6 of this section, data flow diagrams are stated.
 ![Ekran Alıntısı2](https://user-images.githubusercontent.com/64971014/209985660-badd2343-9e3c-4281-ac64-c1444bdab852.PNG)
 ![Ekran Alıntısı3](https://user-images.githubusercontent.com/64971014/209985661-696af04d-2550-432c-8223-32d09a4ee1e1.PNG)
 ![Ekran Alıntısı4](https://user-images.githubusercontent.com/64971014/209985662-f2420a98-7fcd-4fb6-b4a6-6625f4e106d7.PNG)
 ![Ekran Alıntısı5](https://user-images.githubusercontent.com/64971014/209985664-b9094a7d-59c5-4497-975c-093774cbd296.PNG)
 ![Ekran Alıntısı6](https://user-images.githubusercontent.com/64971014/209985658-f0e4220a-6d3f-459a-8cc1-be53e2f97fdb.PNG)
 ### 4.1.4. Activity Diagram
-In figure 7, activity diagram is shown
+In figure 7, the activity diagram is shown
 
 
 ![Ekran Alıntısı7](https://user-images.githubusercontent.com/64971014/209985747-5978e234-c54b-45a2-9a7e-5c6d42a705eb.PNG)
 ### 4.1.5. Class Diagram
-In figure 8, class diagram is shown
+In figure 8, the class diagram is shown
 
 
 ![Ekran Alıntısı8](https://user-images.githubusercontent.com/64971014/209985812-0897cea1-09dc-4283-9d89-8c329d5ca9d5.PNG)
 ### 4.1.6. Sequence Diagram
-In figure 9, activity diagram is stated.
+In figure 9, an activity diagram is stated.
 
 
 ![Ekran Alıntısı9](https://user-images.githubusercontent.com/64971014/209985874-4be33cba-97bd-4cca-b9f3-aa85b7bd2141.PNG)
@@ -161,10 +162,10 @@ In figure 9, activity diagram is stated.
 ![Ekran Alıntısı10](https://user-images.githubusercontent.com/64971014/209985955-1ac80825-8a91-4753-bd9f-d444ae12b14b.PNG)
 
 
-In the figure above, there is the login page of our application. Driver must login before using our
+In the figure above, there is the login page of our application. Driver must log in before using our
 app. After this entry, the processes will start automatically. It is designed so that the user can use it
 easily and get used to it immediately. Thanks to this design, it is aimed to attract the attention of the
-user to the system and to increase the efficiency.
+user to the system and to increase its efficiency.
 ### 4.2.2. Password Page
 ![Ekran Alıntısı11](https://user-images.githubusercontent.com/64971014/209986034-9eed032d-cbfa-46ed-93af-63da34165917.PNG)
 
@@ -184,7 +185,7 @@ system in any situation.
 
 
 In the figure above, there is the create account page of our application. Driver must create an
-account before loginning our app. After this entry, the system will direct the user to the login page
+account before beginning our app. After this entry, the system will direct the user to the login page
 automatically. It is designed so that the user can use it easily and get used to it immediately. Thanks to
 this design, is aimed to attract the attention of the user to the system and to increase the efficiency
 ## 4.3. Requirements Matrix
