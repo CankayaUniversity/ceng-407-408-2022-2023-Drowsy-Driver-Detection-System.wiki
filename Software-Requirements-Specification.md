@@ -26,7 +26,7 @@ requirements and Software Requirements Specification for drowsiness detection.
 ##  1.2. Scope
 Our project is aimed to make an application that will determine the state of sleep by examining the
 state and movement of the user. This determination will not be based solely on the application of computer
-vision. Of course, there will be the instant eye, mouth, and face detection, but it is aimed to use machine
+vision. Of course, there will be the instant eye, mouth, and face detection, but it is aimed at using machine
 learning while eyes detection. In mouth detection, using facial points obtained through different libraries
 such as dlib, the number of yawning will be counted instantly, and a warning will be given to the user
 after passing a certain threshold. Just keeping the user's eyes closed for a long time will not be the only
@@ -52,7 +52,7 @@ Requirements will be mentioned.
 Our project includes different computer science concepts: detection algorithms (Yawning detection
 method, Eyeblink monitoring method), machine algorithms, and computer vision. We will use many
 programming languages for these strategies, including Python and C#. Furthermore, different algorithms
-(YOLO, CNN, and so on), libraries (Flask, Scikit-learn, Keras, and Tensorflow), and IDEs (Jupyter
+(YOLO, CNN, GANs and so on), libraries (Flask, Scikit-learn, Keras, and Tensorflow), and IDEs (Jupyter
 Notebook, Spyder, and Kaggle) are utilized in the development process. Different algorithms and different
 IDEs can be used for different situations. Because, as we saw in the literature review, there are multiple
 algorithms used. No matter how much CNN we said we would use, we believe that using pre-trained
@@ -72,7 +72,7 @@ appearance.
 | Object Detection|The detection of objects is a computer science technology. The computer decides and recognizes what the thing is using visual methods.|
 | Convolutional Neural Network (CNN)|It's a feed-forward artificial neural network with a high level of complexity.|
 |Artificial Neural Network (ANN)|Computer model that processes components that input and outputs results based on predetermined activation functions.|
-
+|Generative Adversarial Networks (GANs)|GANs have revolutionized the field of machine learning by providing a way to create synthetic data that closely resembles real-world examples.|
 
 ### 1.3.3 User Characteristics
 #### 1.3.3.1. Driver
@@ -117,7 +117,7 @@ correctly. There are some cases where this system requires limitations.
 * An attempt has been made to find a solution to the drowsiness problem. However, it is difficult to
 find a solution for each different situation. Likely, the project will not work well in certain
 environmental conditions.
-* In the eye recognition process, which plays an important role in the perception of the drowsiness state, it becomes difficult for the system to function properly when different eye positions occur.
+* In the eye recognition process, which plays an important role in perceiving the drowsiness state, it becomes difficult for the system to function properly when different eye positions occur.
 * For this, mouth detection is also used, but the same problem applies here.
 * Keeping the user's head down causes the system to misunderstand the status of the drowsiness.
 * There is no dual-user availability.
@@ -131,6 +131,7 @@ We will assume that this system is used under the following assumptions and depe
 
 * The device is connected to an integrated camera system in the car.
 * For now, it is assumed that the driver is not driving in the dark.
+* It is assumed that the driver is not wearing sunglasses.
 
 # 2. Reference
 * IEEE Computer Society. (2009). IEEE Standard for Information Technology—Systems Design— Software Design Descriptions. IEEE. New York: IEEE. IEEE Std 1016
