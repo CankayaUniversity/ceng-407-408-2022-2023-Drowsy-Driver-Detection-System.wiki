@@ -1,1 +1,1 @@
-[project work plan](https://www.canva.com/design/DAFcuW4ylyI/EOccXjy6lFFw12AuVIBKZQ/view)
+[CENG 408 Work Plan](https://www.canva.com/design/DAFcuW4ylyI/EOccXjy6lFFw12AuVIBKZQ/view)
