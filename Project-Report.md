@@ -1,4 +1,4 @@
-#  **bstract**
+#  **Abstract**
 The Drowsy Driver Detection System is a project aimed at preventing fatal traffic accidents. One
 of the primary causes of road accidents is driver fatigue. Because of long-distance travel, stress, or
 sleep deprivation, they get tired or fatigued and may fall asleep. By inventing a drowsinessdetecting system, we want to avoid and reduce such incidents. There are several projects and
