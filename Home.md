@@ -10,7 +10,6 @@
 
 [Volkan Mazlum](https://github.com/VolkanMazlum) 201811045
 
-
 ### CONTENTS
 ***
 [Project Work Plan](https://docs.google.com/spreadsheets/d/1_vlsVRGV4JqH9vNCoYmZSGsQj7c4yKenXmjYqZSSOdw/edit?usp=sharing)
