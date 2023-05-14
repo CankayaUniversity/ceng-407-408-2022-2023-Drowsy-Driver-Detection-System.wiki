@@ -136,30 +136,37 @@ There are all the software tools we will use in our system below:
 * Laptop with basic hardware
 * Camera
 ### 4.1.3. Data Flow Diagram
-In figures 2,3,4,5,6 of this section, data flow diagrams are stated.
+In Figures 2,3,4,5,6 of this section, data flow diagrams are stated.
 ![Ekran Alıntısı2](https://user-images.githubusercontent.com/64971014/209985660-badd2343-9e3c-4281-ac64-c1444bdab852.PNG)
 ![Ekran Alıntısı3](https://user-images.githubusercontent.com/64971014/209985661-696af04d-2550-432c-8223-32d09a4ee1e1.PNG)
 ![Ekran Alıntısı4](https://user-images.githubusercontent.com/64971014/209985662-f2420a98-7fcd-4fb6-b4a6-6625f4e106d7.PNG)
 ![Ekran Alıntısı5](https://user-images.githubusercontent.com/64971014/209985664-b9094a7d-59c5-4497-975c-093774cbd296.PNG)
 ![Ekran Alıntısı6](https://user-images.githubusercontent.com/64971014/209985658-f0e4220a-6d3f-459a-8cc1-be53e2f97fdb.PNG)
 ### 4.1.4. Activity Diagram
-In figure 7, the activity diagram is shown
+In Figure 7, the activity diagram is shown
 
 
 ![Ekran Alıntısı7](https://user-images.githubusercontent.com/64971014/209985747-5978e234-c54b-45a2-9a7e-5c6d42a705eb.PNG)
 ### 4.1.5. Class Diagram
-In figure 8, the class diagram is shown
+In Figure 8, the class diagram is shown
 
 
 ![Ekran Alıntısı8](https://user-images.githubusercontent.com/64971014/209985812-0897cea1-09dc-4283-9d89-8c329d5ca9d5.PNG)
 ### 4.1.6. Sequence Diagram
-In figure 9, an activity diagram is stated.
+In Figure 9, an activity diagram is stated.
 
 
 ![Ekran Alıntısı9](https://user-images.githubusercontent.com/64971014/209985874-4be33cba-97bd-4cca-b9f3-aa85b7bd2141.PNG)
+
+### 4.1.7. Project Life-Time Review
+In Figure 10, a lifetime diagram is stated.
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Drowsy-Driver-Detection-System/assets/43505921/6e50f7ac-562e-486f-b70c-89b80976c1ee)
+
+
 ## 4.2. User Interface Design
 ### 4.2.1. Login Page
-![Ekran Alıntısı10](https://user-images.githubusercontent.com/64971014/209985955-1ac80825-8a91-4753-bd9f-d444ae12b14b.PNG)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Drowsy-Driver-Detection-System/assets/43505921/13bcde49-1592-4c79-872f-0dced6331315)
 
 
 In the figure above, there is the login page of our application. Driver must log in before using our
@@ -167,13 +174,13 @@ app. After this entry, the processes will start automatically. It is designed so
 easily and get used to it immediately. Thanks to this design, it is aimed to attract the attention of the
 user to the system and to increase its efficiency.
 ### 4.2.2. Password Page
-![Ekran Alıntısı11](https://user-images.githubusercontent.com/64971014/209986034-9eed032d-cbfa-46ed-93af-63da34165917.PNG)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Drowsy-Driver-Detection-System/assets/43505921/32bfae88-ece2-4564-85b0-3ce116544d66)
 
 
 In this figure, the system is the interface to be used to enable the driver to log in again when an error
 occurs in any input.
 ### 4.2.3. Detection Page
-![Ekran Alıntısı12](https://user-images.githubusercontent.com/64971014/209986098-9fec3fd7-34bb-44af-9761-3565068bd2ed.PNG)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Drowsy-Driver-Detection-System/assets/43505921/a9ea1782-8f8c-4b72-a2fd-f190403bcc7b)
 
 
 This part is the main part of the application. There is a section where the classification and detection
