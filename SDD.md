@@ -1,4 +1,4 @@
-# 1. Introduction
+# 1. Introductio
 This Software Design Description Report provides understandable information on what kind of
 system software should include in our project. This document includes the design of the system in the
 project we will develop, and a general description of the methods used. In this project, we will use
