@@ -188,7 +188,7 @@ results are shown, and even the values and warning system according to these res
 important interface for the system. It is designed simply so that the user can easily perceive the alert
 system in any situation.
 ### 4.2.4. Create Account Page
-![Ekran Alıntısı13](https://user-images.githubusercontent.com/64971014/209986169-2a4964f1-ed87-45f0-97fd-df428b712a71.PNG)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Drowsy-Driver-Detection-System/assets/43505921/57d3b312-ab52-4aeb-b657-f63eed935e20)
 
 
 In the figure above, there is the create account page of our application. Driver must create an
