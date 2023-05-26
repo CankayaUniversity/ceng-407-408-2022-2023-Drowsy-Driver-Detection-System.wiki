@@ -12,7 +12,6 @@
 
 ### CONTENTS
 ***
-***
 [Project Work Plan Ceng-407](https://docs.google.com/spreadsheets/d/1_vlsVRGV4JqH9vNCoYmZSGsQj7c4yKenXmjYqZSSOdw/edit?usp=sharing)
 
 [Project Work Plan Ceng-408](https://www.canva.com/design/DAFcuW4ylyI/EOccXjy6lFFw12AuVIBKZQ/view)
