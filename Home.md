@@ -34,3 +34,5 @@
 [Project User's Manual](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Drowsy-Driver-Detection-System/blob/main/Documents/User_Manual_DrowsyDriverDetectionSystem.pdf) 
 
 [Project Demo Video](https://youtu.be/6BXfPS3N4ak) 
+
+[CENG 407 - Presentation](https://www.canva.com/design/DAFYMjWE18g/SgLUPmJ_DlIA20m3cKdjxw/view?utm_content=DAFYMjWE18g&utm_campaign=designshare&utm_medium=link&utm_source=homepage_design_menu) 
