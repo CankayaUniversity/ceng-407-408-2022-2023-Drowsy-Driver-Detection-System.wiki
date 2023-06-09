@@ -35,7 +35,7 @@
 
 [Project Demo Video](https://youtu.be/6BXfPS3N4ak) 
 
-[Project Poster]
+[Project Poster](https://www.canva.com/design/DAFlRvJFUZY/RKJatn8_uIxVnK0saaTt_w/view?utm_content=DAFlRvJFUZY&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 
 [CENG 407 - Presentation](https://www.canva.com/design/DAFYMjWE18g/SgLUPmJ_DlIA20m3cKdjxw/view?utm_content=DAFYMjWE18g&utm_campaign=designshare&utm_medium=link&utm_source=homepage_design_menu) 
 
