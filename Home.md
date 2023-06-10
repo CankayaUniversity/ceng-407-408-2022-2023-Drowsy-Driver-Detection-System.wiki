@@ -38,4 +38,4 @@
 
 [CENG 407 - Presentation](https://www.canva.com/design/DAFYMjWE18g/SgLUPmJ_DlIA20m3cKdjxw/view?utm_content=DAFYMjWE18g&utm_campaign=designshare&utm_medium=link&utm_source=homepage_design_menu) 
 
-[CENG 408 - Presentation]
+[CENG 408 - Presentation](https://www.canva.com/design/DAFlJCNU0zE/P5fZbUyJfGLSaDb8oFR20g/edit?utm_content=DAFlJCNU0zE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
